@@ -1,0 +1,16 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# PyInstaller 构建产物
+.build/
+.spec/
+*.spec
+
+# 本地依赖与运行时产物
+.buildtools/
+SaRA/
+logs/
+
+# 发布包（由构建脚本生成，不纳入源码仓库）
+*.zip
