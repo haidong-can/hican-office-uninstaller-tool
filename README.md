@@ -53,14 +53,13 @@
 - `README.md`：本说明
 - `LICENSE`：MIT 许可证
 - `THIRD_PARTY_NOTICES.md`：第三方组件声明
-- `office_uninstaller.py`、`build.bat`、`requirements.txt`：源码与重新构建脚本
-- `SaRA/` 目录及微软二进制**不在发布包内**，由程序运行时从微软官方地址下载
+- `SaRA/` 目录、微软二进制及源码/构建脚本**不在发布包内**；源码请访问 Gitee 仓库，引擎由程序运行时从微软官方地址下载
 
 `logs/` 目录由程序在运行时自动创建，用于保存日志。
 
 ## 源码与重新构建
 
-双击 `build.bat` 可重新生成 `HICAN-OfficeUninstaller.exe`（需 Python 3.9+；首次运行会自动安装 PyInstaller 到 `.buildtools/`）。
+源码文件位于 Gitee 仓库，**发布包中不包含**。在源码目录中双击 `build.bat` 可重新生成 `HICAN-OfficeUninstaller.exe`（需 Python 3.9+；首次运行会自动安装 PyInstaller 到 `.buildtools/`）。
 
 ## 法律与商标声明
 
