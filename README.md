@@ -2,18 +2,20 @@
 
 版本：小张同学 1.0.0
 
+仓库：<https://gitee.com/haidong-can/hican-office-uninstaller-tool>
+
 基于微软官方「获取帮助命令行版本（原 SaRA 企业版）」的 `OfficeScrubScenario` 方案，提供 Windows 图形界面，一键彻底删除任意版本 Office（含控制面板卸载后的残留、许可与配置）。
 
 ## 运行环境
 
 - Windows 10 / 11（64 位），需管理员权限（UAC 弹窗点「是」）。
-- 无需安装 Python 或 .NET；发布包中的 `OfficeUninstaller.exe` 可直接运行。
+- 无需安装 Python 或 .NET；发布包中的 `HICAN-OfficeUninstaller.exe` 可直接运行。
 - 首次运行需联网从微软官方地址下载命令行引擎（约 2.6 MB）；引擎超过 30 天会自动更新。离线时可手动下载官方 zip 并在界面中指定解压目录。
 - 本项目**不随包分发微软官方二进制文件**，工具运行时从微软官方地址获取并在本地解压使用。
 
 ## 使用
 
-1. 双击 `OfficeUninstaller.exe`（已内置管理员权限清单，UAC 弹窗点「是」即可；也可右键 → 以管理员身份运行）。
+1. 双击 `HICAN-OfficeUninstaller.exe`（已内置管理员权限清单，UAC 弹窗点「是」即可；也可右键 → 以管理员身份运行）。
 2. 首次运行会自动从微软官方地址下载并解压命令行引擎（新版文件名为 `GetHelpCmd.exe`，旧版为 `SaRAcmd.exe`，工具自动兼容）；已存在且未过期时直接使用。
 3. 启动时会自动扫描一次已安装的 Office 版本，并在下拉列表中给识别到的版本标注 `[已安装]`；也可点「重新检测」随时刷新。
 4. 在「卸载范围」中选择：
@@ -47,7 +49,7 @@
 
 ## 发布包文件
 
-- `OfficeUninstaller.exe`：成品程序（单文件，无需安装 Python）
+- `HICAN-OfficeUninstaller.exe`：成品程序（单文件，无需安装 Python）
 - `README.md`：本说明
 - `LICENSE`：MIT 许可证
 - `THIRD_PARTY_NOTICES.md`：第三方组件声明
@@ -58,7 +60,7 @@
 
 ## 源码与重新构建
 
-双击 `build.bat` 可重新生成 `OfficeUninstaller.exe`（需 Python 3.9+；首次运行会自动安装 PyInstaller 到 `.buildtools/`）。
+双击 `build.bat` 可重新生成 `HICAN-OfficeUninstaller.exe`（需 Python 3.9+；首次运行会自动安装 PyInstaller 到 `.buildtools/`）。
 
 ## 法律与商标声明
 
